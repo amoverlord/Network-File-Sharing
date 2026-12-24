@@ -9,7 +9,11 @@
 
 <p>I built a small Windows domain environment in Azure with a domain controller (**DC-1**) and a client PC (**Client-1**) to simulate a company network. I then created shared folders, set permissions for different groups, and tested access as a standard user.<p/>
 
-- Built the structure that everything else depends on. 
+- Built the structure that everything else depends on.
+- Managed many "computers" from one place
+- Practiced common help desk tickets and security events behind them
+- Organized security groups into a real access-control scenario and built a repeatable troubleshooting method.
+
 
 ## What I Did
 
