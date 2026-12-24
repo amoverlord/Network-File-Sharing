@@ -1,10 +1,15 @@
-# Active Directory File Share Permissions Lab
+<p align="center">
+  <img src="https://i.imgur.com/pU5A58S.png" alt="Microsoft Active Directory Logo"/>
+</p>
 
-**Tools:** Microsoft Azure, Windows Server, Active Directory, NTFS and share permissions
+
+# Active Directory File Share Permissions Lab
 
 ## Overview
 
-I built a small Windows domain environment in Azure with a domain controller (**DC-1**) and a client PC (**Client-1**) to simulate a small-business network. I created shared folders, set permissions for different groups, and tested access as a standard user.
+<p>I built a small Windows domain environment in Azure with a domain controller (**DC-1**) and a client PC (**Client-1**) to simulate a company network. I then created shared folders, set permissions for different groups, and tested access as a standard user.<p/>
+
+- Built the structure that everything else depends on. 
 
 ## What I Did
 
